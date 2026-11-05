@@ -10,7 +10,8 @@ document.addEventListener('DOMContentLoaded', function () {
         'Fresh Graduate',
         'Web Developer',
         'Laravel Developer',
-        'Frontend Developer'
+        'Frontend Developer',
+        'Backend Developer'
     ];
 
     let textIndex = 0;
