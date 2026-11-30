@@ -1,657 +1,972 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Portofolio</title>
 
-    <link href="./dist/output.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
-</head>
+    <link href="./dist/output.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+  </head>
 
-<body class="bg-gray-50 text-gray-700 dark:bg-gray-900 text-gray-500 dark:text-gray-400">
-
+  <body
+    class="bg-gray-50 text-gray-700 dark:bg-gray-900 text-gray-500 dark:text-gray-400"
+  >
     <!-- ========================================================================== -->
     <!-- NAVBAR -->
     <!-- ========================================================================== -->
-    <div id="navbar" class="fixed top-0 left-0 right-0 z-50 ">
-        <nav class="bg-white/20 backdrop-blur-md shadow-sm">
-        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
-                <!-- <img src="https://flowbite.com/images/logo.svg" class="h-8" alt="Flowbite Logo" />
+    <div id="navbar" class="fixed top-0 left-0 right-0 z-50">
+      <nav class="bg-white/20 backdrop-blur-md shadow-sm">
+        <div
+          class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
+        >
+          <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <!-- <img src="https://flowbite.com/images/logo.svg" class="h-8" alt="Flowbite Logo" />
                 <span class="self-center text-2xl font-semibold whitespace-nowrap text-gray-900 dark:text-white">DNC</span> -->
-            </a>
-            <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-dropdown" aria-expanded="false">
-                <span class="sr-only">Open main menu</span>
-                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
-                </svg>
-            </button>
-            <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
-            <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-white/60 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent dark:bg-gray-50/20 md:dark:bg-transparent dark:border-gray-700">
-                <li>
-                    <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-text-gray-100 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"> </a>
-                </li>
-                <li>
-                    <a href="#beranda" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 dark:font-semibold md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Beranda </a>
-                </li>
-                <li>
-                    <a href="#tentang_saya" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 dark:font-semibold md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">tentang saya </a>
-                </li>
-                <li>
-                    <a href="#portofolio" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Portofolio</a>
-                </li>
-                <li>
-                    <a href="#pendidikan" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Pendidikan</a>
-                </li>
-                <!-- <li>
+          </a>
+          <button
+            data-collapse-toggle="navbar-dropdown"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+            aria-controls="navbar-dropdown"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-5 h-5"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 17 14"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M1 1h15M1 7h15M1 13h15"
+              />
+            </svg>
+          </button>
+          <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+            <ul
+              class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-white/60 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent dark:bg-gray-50/20 md:dark:bg-transparent dark:border-gray-700"
+            >
+              <li>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-text-gray-100 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#beranda"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 dark:font-semibold md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                  >Beranda
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#tentang_saya"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 dark:font-semibold md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                  >tentang saya
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#portofolio"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                  >Portofolio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#pendidikan"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                  >Pendidikan</a
+                >
+              </li>
+              <!-- <li>
                     <a href="#prestasi" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-text-gray-100 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Prestasi</a>
                 </li> -->
-                <li>
-                    <button id="dropdownNavbarLink" data-dropdown-toggle="dropdownNavbar" class="flex items-center justify-between w-full py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 md:w-auto dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
-                        Pengalaman 
-                        <svg class="w-2.5 h-2.5 ms-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
-                        </svg>
-                    </button>
-                    <!-- Dropdown menu -->
-                    <div id="dropdownNavbar" class="z-10 hidden font-normal bg-gray-50/90 divide-y divide-gray-100 rounded-lg shadow-sm w-44 backdrop-blur-md dark:bg-gray-700/90 dark:divide-gray-600">
-                        <ul class="py-2 text-sm text-gray-900 " aria-labelledby="dropdownLargeButton">
-                            <li>
-                                <a href="#kerja" class="block px-4 py-2 hover:bg-gray-200 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent ">Kerja</a>
-                            </li>
-                            <li>
-                                <a href="#organisasi" class="block px-4 py-2 hover:bg-gray-200 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent ">Organisasi</a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-                <li>
-                    <a href="#kontak" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Kontak</a>
-                </li>
+              <li>
+                <button
+                  id="dropdownNavbarLink"
+                  data-dropdown-toggle="dropdownNavbar"
+                  class="flex items-center justify-between w-full py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 md:w-auto dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                >
+                  Pengalaman
+                  <svg
+                    class="w-2.5 h-2.5 ms-2.5"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 10 6"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m1 1 4 4 4-4"
+                    />
+                  </svg>
+                </button>
+                <!-- Dropdown menu -->
+                <div
+                  id="dropdownNavbar"
+                  class="z-10 hidden font-normal bg-gray-50/90 divide-y divide-gray-100 rounded-lg shadow-sm w-44 backdrop-blur-md dark:bg-gray-700/90 dark:divide-gray-600"
+                >
+                  <ul
+                    class="py-2 text-sm text-gray-900"
+                    aria-labelledby="dropdownLargeButton"
+                  >
+                    <li>
+                      <a
+                        href="#kerja"
+                        class="block px-4 py-2 hover:bg-gray-200 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                        >Kerja</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="#organisasi"
+                        class="block px-4 py-2 hover:bg-gray-200 dark:text-gray-100 md:dark:hover:text-blue-400 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                        >Organisasi</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <a
+                  href="#kontak"
+                  class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-100 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent"
+                  >Kontak</a
+                >
+              </li>
             </ul>
-            </div>
+          </div>
         </div>
-        </nav>
+      </nav>
     </div>
 
-    <main>
-        <!-- ========================================================================== -->
-        <!-- BERANDA -->
-        <!-- ========================================================================== -->
-        
-        <section id="beranda" class="bg-neutral-primary">
-            <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 grid lg:grid-cols-2 gap-8 lg:gap-16">
+    <main class="pt-20 md:pt-16">
+      <!-- ========================================================================== -->
+      <!-- BERANDA -->
+      <!-- ========================================================================== -->
 
-                <div class="flex flex-col justify-center">
+      <section id="beranda" class="bg-neutral-primary">
+        <div
+          class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 grid lg:grid-cols-2 gap-8 lg:gap-16"
+        >
+          <div class="flex flex-col justify-center">
+            <h2
+              class="text-base font-normal text-body md:text-xl fade-up"
+              data-delay="0"
+            >
+              Halo Saya
+            </h2>
 
-                    <h2 class="text-base font-normal text-body md:text-xl fade-up"
-                        data-delay="0">
-                        Halo
-                    </h2>
+            <h1
+              class="mb-6 text-4xl font-bold tracking-tighter text-heading md:text-5xl lg:text-6xl fade-up"
+              data-delay="200"
+            >
+              Dwi Nur Cahyo
+            </h1>
 
-                    <h1 class="mb-6 text-4xl font-bold tracking-tighter text-heading md:text-5xl lg:text-6xl fade-up"
-                        data-delay="200">
-                        Dwi Nur Cahyo
-                    </h1>
+            <div
+              class="text-fg-brand text-lg inline-flex items-center fade-up"
+              data-delay="400"
+            >
+              <span id="typing-text"></span>
 
-                    <div class="text-fg-brand text-lg inline-flex items-center fade-up"
-                        data-delay="400">
-
-                        <span id="typing-text"></span>
-
-                        <span class="ml-1 w-[2px] h-5 bg-current animate-pulse"></span>
-
-                    </div>
-
-                </div>
-
-                <div class="fade-up" data-delay="600">
-                    <div class="w-full bg-neutral-primary-soft p-6 rounded-base shadow-xs">
-                        <img src="dist/img/profile/pp2.jpeg" alt="Contoh foto tim kerja" class="w-full h-auto rounded-3xl object-cover" >
-                    </div>
-                </div>
-
+              <span class="ml-1 w-[2px] h-5 bg-current animate-pulse"></span>
             </div>
-        </section>
+          </div>
 
-        <!-- ========================================================================== -->
-        <!-- TENTANG SAYA -->
-        <!-- ========================================================================== -->
-        <section id="tentang_saya" class="scroll-mt-24"> 
-            <div class="max-w-screen-xl mx-auto mt-16 px-4 py-7">   
-                <div class="flex flex-col justify-center">
-                    <div class="fade-up" data-delay="50">
-                        <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2"> Tentang Saya </h2>  
-                    </div>
-                    <div class="fade-up" data-delay="200">
-                        <p class="mb-6 text-base font-medium text-secondary lg:text-lg" style="text-align: justify;">
-                            Halo, perkenalkan, saya Dwi Nur Cahyo, lulusan Teknik Informatika dari Universitas Mercu Buana. Saya tertarik pada dunia teknologi, khususnya pengembangan website dan IT support. 
-                            Saya berkomitmen menciptakan pengalaman digital yang tidak hanya menarik secara visual, tetapi juga fungsional dan responsif. Selama masa studi, saya terus mengasah kemampuan teknis dan memiliki pengalaman menggunakan
-                             PHP, JavaScript, HTML, dan CSS, serta dapat menggunakan Figma untuk merancang prototipe.
-                        </p>
-                    </div>
-                </div>
-                <div class="py-6 px-4 mx-auto max-w-screen-xl lg:py-6 grid lg:grid-cols-2 gap-8 lg:gap-10">
-                    <div class="fade-up" data-delay="400">
-                        <section id="kontak" class="scroll-mt-24">    
-                            <div class="flex flex-col justify-center">
-                                <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2"> Spesialis & Tech Stack </h2>  
-                                <p class="mb-6 text-base font-medium text-secondary lg:text-lg" style="text-align: justify;">
-                                    Sebagai Full Stack Web Developer, spesialisasi saya ada pada pengembangan sistem menggunakan PHP dengan framework Laravel. Keahlian utama saya meliputi:
-                                    <br><strong>Backend:</strong>  PHP (Laravel), RESTful API Development.
-                                    <br><strong>Database:</strong> MySQL, PosgreSQL
-                                    <br><strong>Frontend Dasar:</strong> HTML, CSS, JavaScript (termasuk utility-first framework seperti Tailwind CSS, Bootstrap).
-                                </p>
-                            </div>
-                        </section>
-                    </div>
-                    <div class="fade-up" data-delay="600">
-                        <div class="flex flex-col justify-center  -mt-6 max-w-2xl mx-auto">
-                            <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2"> Kontak</h2>  
-                            <p class="mb-6 text-base font-medium text-secondary lg:text-lg" style="text-align: justify;">
-                               Saya terbuka untuk kesempatan kerja di bidang pengembangan website dan IT support. Silakan hubungi saya melalui email atau media sosial untuk berdiskusi lebih lanjut.
-                            </p>
-                        <div class="w-full border-t border-slate-400 pt-8 "></div>
-                        <div class="mb-5 flex items-center justify-center">
-                            <!-- whatsapp -->
-                            <a
-                                href="https://wa.me/6281380730545?text=halo%20saya%20ingin%20kerjasama"
-                                target="_blank"
-                                class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
-                            >
-                                <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>WhatsApp</title>
-                                <path
-                                    d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.59 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.74 1.46h.01c6.57 0 11.92-5.35 11.93-11.92a11.85 11.85 0 0 0-3.48-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.72.98.99-3.63-.23-.37a9.88 9.88 0 0 1-1.52-5.28c0-5.47 4.46-9.92 9.94-9.92a9.87 9.87 0 0 1 7.03 2.91 9.87 9.87 0 0 1 2.9 7.04c0 5.48-4.46 9.94-9.99 9.94Zm5.46-7.44c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.78-1.66-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.08 4.5.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"
-                                />
-                                </svg>
-                            </a>
-    
-                            <!-- Whatsapp -->
-                            <a
-                                href="mailto:dwinurcahyo.1e@gmail.com"
-                                target="_blank"
-                                class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
-                            >
-                                <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Gmail</title>
-                                <path
-                                    d="M24 5.457v13.086a2.18 2.18 0 0 1-2.182 2.182h-.545V7.418L12 14.4 2.727 7.418v13.307h-.545A2.18 2.18 0 0 1 0 18.543V5.457a2.18 2.18 0 0 1 2.182-2.182h.436L12 10.255l9.382-6.98h.436A2.18 2.18 0 0 1 24 5.457z"
-                                />
-                                </svg>
-                            </a>
-    
-                            <!-- Instagram -->
-                            <a
-                                href="https://www.instagram.com/_dwinurcahyo"
-                                target="_blank"
-                                class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
-                            >
-                                <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>Instagram</title>
-                                <path
-                                    d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"
-                                />
-                                </svg>
-                            </a>
-    
-                            <!-- github -->
-                            <a
-                                href="https://github.com/Dwinurcahyo2"
-                                target="_blank"
-                                class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
-                            >
-                                <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>GitHub</title>
-                                <path
-                                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                                />
-                                </svg>
-                            </a>
-    
-                            <!-- LinkedIn -->
-                            <a
-                                href="https://www.linkedin.com/in/dwi-nurcahyo-081532245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                                target="_blank"
-                                class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
-                            >
-                                <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <title>LinkedIn</title>
-                                <path
-                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-                                />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
+          <div class="fade-up" data-delay="600">
+            <div
+              class="w-full bg-neutral-primary-soft p-6 rounded-base shadow-xs"
+            >
+              <img
+                src="dist/img/profile/pp2.jpeg"
+                alt="Contoh foto tim kerja"
+                class="w-full h-auto rounded-3xl object-cover"
+              />
             </div>
-        </section>
-      
-        <!-- ========================================================================== -->
-        <!-- PORTOFOLIO -->
-        <!-- ========================================================================== -->
-        <section id="portofolio" class="scroll-mt-24">   
-            <!-- <div class="bg-slate-50"> -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2">
-                    <h2 class="text-4xl md:text-5xl font-bold text-heading text-center"> Portofolio </h2>  
-                    <p class="pr-8 pl-8 text-base font-medium text-secondary lg:text-lg text-center">
-                        Berikut beberapa proyek yang pernah saya kerjakan,mulai dari pengembangan website hingga perancangan antarmuka. 
-                        Setiap proyek mencerminkan komitmen saya pada tampilan yang menarik, fungsional, dan responsif.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================== -->
+      <!-- TENTANG SAYA -->
+      <!-- ========================================================================== -->
+
+      <section id="tentang_saya" class="scroll-mt-24">
+        <div class="max-w-screen-xl mx-auto mt-16 px-4 py-7">
+          <div class="flex flex-col justify-center">
+            <div class="fade-up" data-delay="50">
+              <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2">
+                Tentang Saya
+              </h2>
+            </div>
+
+            <div class="fade-up" data-delay="200">
+              <p
+                class="mb-6 text-base font-medium text-secondary lg:text-lg"
+                style="text-align: justify"
+              >
+                Halo, perkenalkan, saya Dwi Nur Cahyo, lulusan Teknik
+                Informatika dari Universitas Mercu Buana. Saya tertarik pada
+                dunia teknologi, khususnya pengembangan website dan IT support.
+                Saya berkomitmen menciptakan pengalaman digital yang tidak hanya
+                menarik secara visual, tetapi juga fungsional dan responsif.
+                Selama masa studi, saya terus mengasah kemampuan teknis dan
+                memiliki pengalaman menggunakan PHP, JavaScript, HTML, dan CSS,
+                serta dapat menggunakan Figma untuk merancang prototipe.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="py-6 px-4 mx-auto max-w-screen-xl lg:py-6 grid lg:grid-cols-2 gap-8 lg:gap-10"
+          >
+            <div class="fade-up" data-delay="400">
+              <section id="spesialis" class="scroll-mt-24">
+                <div class="flex flex-col justify-center">
+                  <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2">
+                    Spesialis & Tech Stack
+                  </h2>
+
+                  <p
+                    class="mb-6 text-base font-medium text-secondary lg:text-lg"
+                    style="text-align: justify"
+                  >
+                    Sebagai Full Stack Web Developer, spesialisasi saya ada pada
+                    pengembangan sistem menggunakan PHP dengan framework
+                    Laravel. Keahlian utama saya meliputi:
+                    <br />
+                    <strong>Backend:</strong> PHP (Laravel), RESTful API
+                    Development.
+                    <br />
+                    <strong>Database:</strong> MySQL, PosgreSQL
+                    <br />
+                    <strong>Frontend Dasar:</strong> HTML, CSS, JavaScript
+                    (termasuk utility-first framework seperti Tailwind CSS,
+                    Bootstrap).
+                  </p>
                 </div>
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-left" data-delay="50">  
-                    <!-- porto 1 -->
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div>
-                            <div class="w-full rounded-xl shadow-xs">
-                                <img src="dist/img/portofolio/proyek1.png" alt="Landing page Unit Layanan Terpadu Universitas Mercu Buana" class="w-full h-auto rounded-xl object-cover">
-                            </div>
-                        </div>
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Unit Layanan Terpadu Universitas Mercu Buana(ULT)</strong></p>
-                            <p class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl">Pengembangan</p>
-                            <p class="mb-3 text-base font-medium text-secondary lg:text-lg text-justify">Situs ini berfungsi sebagai sistem satu pintu (one-stop service) yang mengintegrasikan berbagai layanan administrasi pendidikan dan akademik untuk mahasiswa, dosen, serta staf kampus</p> 
-                            <!-- <p class="mb-3 text-base font-medium text-secondary lg:text-lg text-justify">kontribusi saya dalam proyek ini yaitu :</p>
+              </section>
+            </div>
+
+            <div class="fade-up" data-delay="600">
+              <section id="kontak" class="scroll-mt-24"></section>
+              <div class="flex flex-col justify-center -mt-6 max-w-2xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-heading mb-2">
+                  Kontak
+                </h2>
+
+                <p
+                  class="mb-6 text-base font-medium text-secondary lg:text-lg"
+                  style="text-align: justify"
+                >
+                  Saya terbuka untuk kesempatan kerja di bidang pengembangan
+                  website dan IT support. Silakan hubungi saya melalui email
+                  atau media sosial untuk berdiskusi lebih lanjut.
+                </p>
+              </div>
+
+              <div class="w-full border-t border-slate-400 pt-8"></div>
+
+              <div class="mb-5 flex items-center justify-center">
+                <!-- WhatsApp -->
+                <a
+                  href="https://wa.me/6281380730545?text=halo%20saya%20ingin%20kerjasama"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
+                >
+                  <svg
+                    role="img"
+                    width="20"
+                    class="fill-current"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <title>WhatsApp</title>
+                    <path
+                      d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.59 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.74 1.46h.01c6.57 0 11.92-5.35 11.93-11.92a11.85 11.85 0 0 0-3.48-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.72.98.99-3.63-.23-.37a9.88 9.88 0 0 1-1.52-5.28c0-5.47 4.46-9.92 9.94-9.92a9.87 9.87 0 0 1 7.03 2.91 9.87 9.87 0 0 1 2.9 7.04c0 5.48-4.46 9.94-9.99 9.94Zm5.46-7.44c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.8-1.49-1.78-1.66-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.08 4.5.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"
+                    />
+                  </svg>
+                </a>
+
+                <!-- Email -->
+                <a
+                  href="mailto:dwinurcahyo.1e@gmail.com"
+                  class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
+                >
+                  <svg
+                    role="img"
+                    width="20"
+                    class="fill-current"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <title>Gmail</title>
+                    <path
+                      d="M24 5.457v13.086a2.18 2.18 0 0 1-2.182 2.182h-.545V7.418L12 14.4 2.727 7.418v13.307h-.545A2.18 2.18 0 0 1 0 18.543V5.457a2.18 2.18 0 0 1 2.182-2.182h.436L12 10.255l9.382-6.98h.436A2.18 2.18 0 0 1 24 5.457z"
+                    />
+                  </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a
+                  href="https://www.instagram.com/_dwinurcahyo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
+                >
+                  <svg
+                    role="img"
+                    width="20"
+                    class="fill-current"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <title>Instagram</title>
+                    <path
+                      d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"
+                    />
+                  </svg>
+                </a>
+
+                <!-- GitHub -->
+                <a
+                  href="https://github.com/Dwinurcahyo2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
+                >
+                  <svg
+                    role="img"
+                    width="20"
+                    class="fill-current"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <title>GitHub</title>
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                    />
+                  </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a
+                  href="https://www.linkedin.com/in/dwi-nurcahyo-081532245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mr-3 flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-gray-500 text-slate-300 hover:border-primary hover:bg-black hover:text-white"
+                >
+                  <svg
+                    role="img"
+                    width="20"
+                    class="fill-current"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <title>LinkedIn</title>
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================== -->
+      <!-- PORTOFOLIO -->
+      <!-- ========================================================================== -->
+      <section id="portofolio" class="scroll-mt-24">
+        <!-- <div class="bg-slate-50"> -->
+        <div class="max-w-screen-xl mx-auto px-4 py-2">
+          <div class="fade-up" data-delay="50">
+            <h2 class="text-4xl md:text-5xl font-bold text-heading text-center">
+              Portofolio
+            </h2>
+          </div>
+          <div class="fade-up" data-delay="100">
+            <p
+              class="pr-8 pl-8 text-base font-medium text-secondary lg:text-lg text-center"
+            >
+              Berikut beberapa proyek yang pernah saya kerjakan,mulai dari
+              pengembangan website hingga perancangan antarmuka. Setiap proyek
+              mencerminkan komitmen saya pada tampilan yang menarik, fungsional,
+              dan responsif.
+            </p>
+          </div>
+        </div>
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-left"
+          data-delay="50"
+        >
+          <!-- porto 1 -->
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div>
+              <div class="w-full rounded-xl shadow-xs">
+                <img
+                  src="dist/img/portofolio/proyek1.png"
+                  alt="Landing page Unit Layanan Terpadu Universitas Mercu Buana"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong
+                  >Unit Layanan Terpadu Universitas Mercu Buana(ULT)</strong
+                >
+              </p>
+              <p
+                class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pengembangan
+              </p>
+              <p
+                class="mb-3 text-base font-medium text-secondary lg:text-lg text-justify"
+              >
+                Situs ini berfungsi sebagai sistem satu pintu (one-stop service)
+                yang mengintegrasikan berbagai layanan administrasi pendidikan
+                dan akademik untuk mahasiswa, dosen, serta staf kampus
+              </p>
+              <!-- <p class="mb-3 text-base font-medium text-secondary lg:text-lg text-justify">kontribusi saya dalam proyek ini yaitu :</p>
                             <ul class="mb-3 text-base font-medium text-secondary lg:text-lg text-justify">
                                 <li>- Mengembangkan fitur permohonan surat izin observasi dan stud lapangan.</li>
                                 <li>- Mengimplementasikan fitur-fitur </li>
                                 <li>- Melakukan pengujian dan debugging untuk memastikan sistem berjalan dengan baik.</li>
                             </ul> -->
-                        </div> 
-                    </div>
-                </div>
-                
-                <!-- porto 2 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-right" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>PDPS</strong></p>
-                            <p class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl">Pengembangan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                program resmi dari Kemendikbudristek yang diimplementasikan secara penuh oleh Universitas Mercu Buana (UMB). 
-                                Program ini memberikan kesempatan bagi mahasiswa UMB untuk belajar di luar program studi atau luar kampus demi meningkatkan kompetensi soft skill dan hard skill
-                            </p>
-                        </div>
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                    src="dist/img/portofolio/proyek2.png"
-                                    alt="Landing page PDPS Universitas Mercu Buana"
-                                    class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            
-                <!-- porto 3 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-left" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                src="dist/img/portofolio/proyek3.png"
-                                alt="Landing page Online Library Sistem v2 (OLS)"
-                                class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Online Library Sistem v2 (OLS)</strong></p>
-                            <p class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl">Pengembangan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                sistem informasi perpustakaan digital resmi milik Universitas Mercu Buana yang mengintegrasikan seluruh operasional pengelolaan literatur kampus. 
-                                Platform ini berfungsi sebagai sarana penunjang utama bagi mahasiswa, dosen, dan staf perpustakaan dalam melakukan pencarian katalog buku, pengelolaan sirkulasi seperti peminjaman dan pengembalian administrasi pustaka,
-                                hingga proses pengadaan dan pengolahan koleksi secara daring.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            
-                <!-- porto 4 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-right" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Sistem Rekomendasi Wisata</strong></p>
-                            <p class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl">Pembangunan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                Sistem Rekomendasi Wisata adalah sebuah platform yang dirancang untuk membantu pengguna menemukan destinasi wisata yang sesuai dengan preferensi mereka. 
-                                sistem ini merekomendasikan berdasarkan data yang telah di input pengguna seperti lokasi, untuk memberikan saran destinasi wisata yang relevan dan menarik.
-                            </p>
-                        </div>
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                    src="dist/img/portofolio/proyek4.png"
-                                    alt="Landing page Sistem Rekomendasi Wisata"
-                                    class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- porto 5 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-left" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                src="dist/img/portofolio/proyek5.png"
-                                alt="Landing page Sistem Booking Lapangan Futsal"
-                                class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Sistem Booking Lapangan Futsal</strong></p>
-                            <p class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl">Pembangunan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                Sistem Booking Lapangan Futsal adalah sebuah platform yang dirancang untuk memudahkan pengguna dalam melakukan reservasi lapangan futsal secara online. 
-                                Sistem ini memungkinkan pengguna untuk melihat ketersediaan lapangan, memilih jadwal yang diinginkan, dan melakukan pembayaran secara digital, sehingga proses booking menjadi lebih efisien dan nyaman.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- porto 6 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 *: fade-right" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Sistem Absensi Magang & Pekerja Lepas</strong></p>
-                            <p class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl">Pembangunan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                Sistem Absensi Magang & Pekerja Lepas adalah sebuah platform yang dirancang untuk mengelola dan memantau kehadiran magang serta pekerja lepas secara efisien. 
-                                Sistem ini memungkinkan administrator untuk mencatat kehadiran dan memberikan laporan secara real-time.
-                            </p>
-                        </div>
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                    src="dist/img/portofolio/proyek6.png"
-                                    alt="Landing page Sistem Absensi Magang & Pekerja Lepas"
-                                    class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- porto 7 -->
-                <div class="max-w-screen-xl mx-auto px-4 py-2 fade-right" data-delay="50">  
-                    <div class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16">
-                        <div>
-                            <div class="w-full bg-neutral-primary-soft rounded-base shadow-xs">
-                                <img
-                                src="dist/img/portofolio/proyek7.png"
-                                alt="Landing page Sistem Manajemen Barbershop"
-                                class="w-full h-auto rounded-xl object-cover"
-                                >
-                            </div>
-                        </div>
-                        <div class="flex flex-col justify-center">
-                            <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl "><strong>Sistem Manajemen Barbershop</strong></p>
-                            <p class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl">Pembangunan</p>
-                            <p class="mb-3 text-xl text-body text-justify">
-                                Sistem Manajemen Barbershop adalah sebuah platform yang dirancang untuk membantu pemilik barbershop dalam mengelola operasional bisnis mereka secara efisien. 
-                                Sistem ini mencakup fitur-fitur seperti manajemen pelanggan member, pengelolaan absensi, gaji karyawan, jadwal cuti dan pelaporan keuangan, sehingga pemilik dapat fokus pada pelayanan pelanggan dan pertumbuhan bisnis.
-                            </p>
-                        </div>
-                    </div>
-                </div> 
             </div>
-        </section>
+          </div>
+        </div>
 
-        <!-- ========================================================================== -->
-        <!-- PENDIDIKAN -->
-        <!-- ========================================================================== -->
-        <section id="pendidikan" class="py-16">
-            <div class="max-w-screen-xl mx-auto px-4">
-                <!-- Heading -->
-                <div class="text-center mb-10">
-                    <h2 class="text-4xl md:text-5xl font-bold text-heading">
-                        Pendidikan & Sertifikat
-                    </h2>
-
-                    <p class="mt-3 text-body max-w-2xl mx-auto">
-                        Riwayat pendidikan dan latar belakang akademik saya.
-                    </p>
-                </div>
-                <!-- Education Cards -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-
-                    <!-- SMK -->
-                    <div class="group relative overflow-hidden rounded-2xl border border-default bg-gray-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700">
-                        <!-- Accent -->
-                        <div class="absolute top-0 left-0 w-full h-1 bg-blue-600"></div>
-                        <div class="flex items-start justify-between gap-4">
-                             <h3 class="text-xl font-bold text-heading">
-                                SMK PUSTEK SERPONG
-                            </h3>
-                            <span class="text-xs font-medium text-body bg-neutral-100 px-3 py-1 rounded-full">
-                                SMK
-                            </span>
-                        </div>
-                        <div class="mt-5">
-                            <p class="mt-2 text-body">
-                                Teknik Komputer dan Jaringan
-                            </p>
-                            <a href="https://smkpustekserpong.sch.id"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="inline-flex items-center gap-2 mt-5 text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">
-                                Kunjungi website
-                                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    fill="none" viewBox="0 0 24 24"
-                                    stroke="currentColor">
-                                    <path stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="2"
-                                        d="M13.5 6H19v5.5M19 6l-8 8M17 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Universitas -->
-                    <div class="group relative overflow-hidden rounded-2xl border border-default bg-gray-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700">
-                        <!-- Accent -->
-                        <div class="absolute top-0 left-0 w-full h-1 bg-blue-600"></div>
-                        <div class="flex items-start justify-between gap-4">
-                            <!-- Tahun -->
-                            <h3 class="text-xl font-bold text-heading">
-                                Universitas Mercu Buana
-                            </h3>
-                            <span class="text-xs font-medium text-body bg-neutral-100 px-3 py-1 rounded-full">
-                                2026
-                            </span>
-                        </div>
-                        <div class="mt-5">
-
-                            <p class="mt-2 text-body">
-                                Program Studi Teknik Informatika
-                            </p>
-
-                            <div class="flex flex-wrap items-center gap-2 mt-4">
-                                <span class="text-sm text-body">
-                                    Lulus 2026
-                                </span>
-
-                                <span class="w-1 h-1 rounded-full bg-neutral-400"></span>
-
-                                <span class="text-sm font-semibold text-blue-600">
-                                    IPK 3.71 / 4.00
-                                </span>
-                            </div>
-                            <a href="https://mercubuana.ac.id/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="inline-flex items-center gap-2 mt-5 text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">
-                                Kunjungi website
-                                <svg class="w-4 h-4 transition-transform group-hover:translate-x-1"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    fill="none" viewBox="0 0 24 24"
-                                    stroke="currentColor">
-                                    <path stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="2"
-                                        d="M13.5 6H19v5.5M19 6l-8 8M17 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
+        <!-- porto 2 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-right"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>PDPS</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pengembangan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                program resmi dari Kemendikbudristek yang diimplementasikan
+                secara penuh oleh Universitas Mercu Buana (UMB). Program ini
+                memberikan kesempatan bagi mahasiswa UMB untuk belajar di luar
+                program studi atau luar kampus demi meningkatkan kompetensi soft
+                skill dan hard skill
+              </p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 mt-4 gap-6 max-w-6xl mx-auto">
-                <!-- BNSP -->
-                <button
-                    type="button"
-                    class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                    data-image="dist/img/pendidikan/BNSP.jpg"
-                    data-title="Sertifikat BNSP"
-                >
-                    <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                        <img
-                            src="dist/img/pendidikan/BNSP.jpg"
-                            alt="Sertifikat BNSP"
-                            class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
-                        >
-                    </div>
-
-                    <div class="mt-4">
-                        <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                            Sertifikat BNSP
-                        </h3>
-
-                        <p class="mt-1 text-sm text-gray-500">
-                            Klik untuk melihat sertifikat
-                        </p>
-                    </div>
-                </button>
-
-
-                <!-- CCNA -->
-                <button
-                    type="button"
-                    class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                    data-image="dist/img/pendidikan/CCNA.jpg"
-                    data-title="Sertifikat CCNA"
-                >
-                    <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                        <img
-                            src="dist/img/pendidikan/CCNA.jpg"
-                            alt="Sertifikat CCNA"
-                            class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
-                        >
-                    </div>
-
-                    <div class="mt-4">
-                        <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                            Sertifikat CCNA
-                        </h3>
-
-                        <p class="mt-1 text-sm text-gray-500">
-                            Klik untuk melihat sertifikat
-                        </p>
-                    </div>
-                </button>
-
-
-                <!-- Coursera -->
-                <button
-                    type="button"
-                    class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                    data-image="dist/img/pendidikan/coursera.jpg"
-                    data-title="Sertifikat Coursera"
-                >
-                    <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                        <img
-                            src="dist/img/pendidikan/coursera.jpg"
-                            alt="Sertifikat Coursera"
-                            class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
-                        >
-                    </div>
-
-                    <div class="mt-4">
-                        <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                            Sertifikat Coursera
-                        </h3>
-
-                        <p class="mt-1 text-sm text-gray-500">
-                            Klik untuk melihat sertifikat
-                        </p>
-                    </div>
-                </button>
-
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek2.png"
+                  alt="Landing page PDPS Universitas Mercu Buana"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
             </div>
-            <!-- MODAL -->
+          </div>
+        </div>
+
+        <!-- porto 3 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-left"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek3.png"
+                  alt="Landing page Online Library Sistem v2 (OLS)"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>Online Library Sistem v2 (OLS)</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-blue-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pengembangan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                sistem informasi perpustakaan digital resmi milik Universitas
+                Mercu Buana yang mengintegrasikan seluruh operasional
+                pengelolaan literatur kampus. Platform ini berfungsi sebagai
+                sarana penunjang utama bagi mahasiswa, dosen, dan staf
+                perpustakaan dalam melakukan pencarian katalog buku, pengelolaan
+                sirkulasi seperti peminjaman dan pengembalian administrasi
+                pustaka, hingga proses pengadaan dan pengolahan koleksi secara
+                daring.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- porto 4 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-right"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>Sistem Rekomendasi Wisata</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pembangunan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                Sistem Rekomendasi Wisata adalah sebuah platform yang dirancang
+                untuk membantu pengguna menemukan destinasi wisata yang sesuai
+                dengan preferensi mereka. sistem ini merekomendasikan
+                berdasarkan data yang telah di input pengguna seperti lokasi,
+                untuk memberikan saran destinasi wisata yang relevan dan
+                menarik.
+              </p>
+            </div>
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek4.png"
+                  alt="Landing page Sistem Rekomendasi Wisata"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- porto 5 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-left"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek5.png"
+                  alt="Landing page Sistem Booking Lapangan Futsal"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>Sistem Booking Lapangan Futsal</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pembangunan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                Sistem Booking Lapangan Futsal adalah sebuah platform yang
+                dirancang untuk memudahkan pengguna dalam melakukan reservasi
+                lapangan futsal secara online. Sistem ini memungkinkan pengguna
+                untuk melihat ketersediaan lapangan, memilih jadwal yang
+                diinginkan, dan melakukan pembayaran secara digital, sehingga
+                proses booking menjadi lebih efisien dan nyaman.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- porto 6 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 *: fade-right"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>Sistem Absensi Magang & Pekerja Lepas</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pembangunan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                Sistem Absensi Magang & Pekerja Lepas adalah sebuah platform
+                yang dirancang untuk mengelola dan memantau kehadiran magang
+                serta pekerja lepas secara efisien. Sistem ini memungkinkan
+                administrator untuk mencatat kehadiran dan memberikan laporan
+                secara real-time.
+              </p>
+            </div>
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek6.png"
+                  alt="Landing page Sistem Absensi Magang & Pekerja Lepas"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- porto 7 -->
+        <div
+          class="max-w-screen-xl mx-auto px-4 py-2 fade-right"
+          data-delay="50"
+        >
+          <div
+            class="rounded-xl shadow-lg p-8 mx-auto max-w-screen-xl lg:py-4 grid lg:grid-cols-2 gap-8 lg:gap-16"
+          >
+            <div>
+              <div
+                class="w-full bg-neutral-primary-soft rounded-base shadow-xs"
+              >
+                <img
+                  src="dist/img/portofolio/proyek7.png"
+                  alt="Landing page Sistem Manajemen Barbershop"
+                  class="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            </div>
+            <div class="flex flex-col justify-center">
+              <p class="text-4xl mb-2 text-heading lg:pt-1 lg:text-3xl">
+                <strong>Sistem Manajemen Barbershop</strong>
+              </p>
+              <p
+                class="w-fit self-start bg-green-500 text-white py-1 px-2 rounded-xl"
+              >
+                Pembangunan
+              </p>
+              <p class="mb-3 text-xl text-body text-justify">
+                Sistem Manajemen Barbershop adalah sebuah platform yang
+                dirancang untuk membantu pemilik barbershop dalam mengelola
+                operasional bisnis mereka secara efisien. Sistem ini mencakup
+                fitur-fitur seperti manajemen pelanggan member, pengelolaan
+                absensi, gaji karyawan, jadwal cuti dan pelaporan keuangan,
+                sehingga pemilik dapat fokus pada pelayanan pelanggan dan
+                pertumbuhan bisnis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================== -->
+      <!-- PENDIDIKAN -->
+      <!-- ========================================================================== -->
+      <section id="pendidikan" class="py-16">
+        <div class="max-w-screen-xl mx-auto px-4">
+          <!-- Heading -->
+          <div class="text-center mb-10">
+            <h2 class="text-4xl md:text-5xl font-bold text-heading">
+              Pendidikan & Sertifikat
+            </h2>
+
+            <p class="mt-3 text-body max-w-2xl mx-auto">
+              Riwayat pendidikan dan latar belakang akademik saya.
+            </p>
+          </div>
+          <!-- Education Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            <!-- SMK -->
             <div
-                id="certificate-modal"
-                class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/70 p-4"
+              class="group relative overflow-hidden rounded-2xl border border-default bg-gray-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
             >
-
-                <div
-                    id="certificate-modal-content"
-                    class="relative max-h-[95vh] w-full max-w-5xl overflow-hidden rounded-2xl bg-white shadow-2xl"
+              <!-- Accent -->
+              <div class="absolute top-0 left-0 w-full h-1 bg-blue-600"></div>
+              <div class="flex items-start justify-between gap-4">
+                <h3 class="text-xl font-bold text-heading">
+                  SMK PUSTEK SERPONG
+                </h3>
+                <span
+                  class="text-xs font-medium text-body bg-neutral-100 px-3 py-1 rounded-full"
                 >
-
-                    <!-- Header -->
-                    <div class="flex items-center justify-between border-b border-gray-200 bg-white px-5 py-4">
-
-                        <div>
-                            <h2
-                                id="certificate-title"
-                                class="text-lg font-semibold text-gray-900"
-                            >
-                                Sertifikat
-                            </h2>
-
-                            <p class="text-sm text-gray-500">
-                                Detail sertifikat
-                            </p>
-                        </div>
-
-                        <button
-                            type="button"
-                            id="certificate-close"
-                            class="rounded-lg p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-700"
-                        >
-                            <svg
-                                class="h-5 w-5"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                stroke="currentColor"
-                            >
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="2"
-                                    d="M6 6l12 12M18 6L6 18"
-                                />
-                            </svg>
-                        </button>
-                    </div>
-                    <!-- Image -->
-                    <div class="flex max-h-[calc(95vh-80px)] items-center justify-center overflow-auto bg-gray-100 p-6">
-                        <img
-                            id="certificate-modal-image"
-                            src=""
-                            alt=""
-                            class="max-h-[75vh] max-w-full rounded-lg object-contain shadow-lg"
-                        >
-                    </div>
-                </div>
+                  SMK
+                </span>
+              </div>
+              <div class="mt-5">
+                <p class="mt-2 text-body">Teknik Komputer dan Jaringan</p>
+                <a
+                  href="https://smkpustekserpong.sch.id"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 mt-5 text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors"
+                >
+                  Kunjungi website
+                  <svg
+                    class="w-4 h-4 transition-transform group-hover:translate-x-1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13.5 6H19v5.5M19 6l-8 8M17 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5"
+                    />
+                  </svg>
+                </a>
+              </div>
             </div>
-        </section>
 
+            <!-- Universitas -->
+            <div
+              class="group relative overflow-hidden rounded-2xl border border-default bg-gray-50 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+            >
+              <!-- Accent -->
+              <div class="absolute top-0 left-0 w-full h-1 bg-blue-600"></div>
+              <div class="flex items-start justify-between gap-4">
+                <!-- Tahun -->
+                <h3 class="text-xl font-bold text-heading">
+                  Universitas Mercu Buana
+                </h3>
+                <span
+                  class="text-xs font-medium text-body bg-neutral-100 px-3 py-1 rounded-full"
+                >
+                  2026
+                </span>
+              </div>
+              <div class="mt-5">
+                <p class="mt-2 text-body">Program Studi Teknik Informatika</p>
 
-        <!-- ========================================================================== -->
-        <!-- PRESTASI -->
-        <!-- ========================================================================== -->
-        <!-- <section id="prestasi">
+                <div class="flex flex-wrap items-center gap-2 mt-4">
+                  <span class="text-sm text-body"> Lulus 2026 </span>
+
+                  <span class="w-1 h-1 rounded-full bg-neutral-400"></span>
+
+                  <span class="text-sm font-semibold text-blue-600">
+                    IPK 3.71 / 4.00
+                  </span>
+                </div>
+                <a
+                  href="https://mercubuana.ac.id/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 mt-5 text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors"
+                >
+                  Kunjungi website
+                  <svg
+                    class="w-4 h-4 transition-transform group-hover:translate-x-1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13.5 6H19v5.5M19 6l-8 8M17 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 mt-4 gap-6 max-w-6xl mx-auto"
+        >
+          <!-- BNSP -->
+          <button
+            type="button"
+            class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+            data-image="dist/img/pendidikan/BNSP.jpg"
+            data-title="Sertifikat BNSP"
+          >
+            <div
+              class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+            >
+              <img
+                src="dist/img/pendidikan/BNSP.jpg"
+                alt="Sertifikat BNSP"
+                class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                Sertifikat BNSP
+              </h3>
+
+              <p class="mt-1 text-sm text-gray-500">
+                Klik untuk melihat sertifikat
+              </p>
+            </div>
+          </button>
+
+          <!-- CCNA -->
+          <button
+            type="button"
+            class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+            data-image="dist/img/pendidikan/CCNA.jpg"
+            data-title="Sertifikat CCNA"
+          >
+            <div
+              class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+            >
+              <img
+                src="dist/img/pendidikan/CCNA.jpg"
+                alt="Sertifikat CCNA"
+                class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                Sertifikat CCNA
+              </h3>
+
+              <p class="mt-1 text-sm text-gray-500">
+                Klik untuk melihat sertifikat
+              </p>
+            </div>
+          </button>
+
+          <!-- Coursera -->
+          <button
+            type="button"
+            class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+            data-image="dist/img/pendidikan/coursera.jpg"
+            data-title="Sertifikat Coursera"
+          >
+            <div
+              class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+            >
+              <img
+                src="dist/img/pendidikan/coursera.jpg"
+                alt="Sertifikat Coursera"
+                class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                Sertifikat Coursera
+              </h3>
+
+              <p class="mt-1 text-sm text-gray-500">
+                Klik untuk melihat sertifikat
+              </p>
+            </div>
+          </button>
+        </div>
+        <!-- MODAL -->
+        <div
+          id="certificate-modal"
+          class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/70 p-4"
+        >
+          <div
+            id="certificate-modal-content"
+            class="relative max-h-[95vh] w-full max-w-5xl overflow-hidden rounded-2xl bg-white shadow-2xl"
+          >
+            <!-- Header -->
+            <div
+              class="flex items-center justify-between border-b border-gray-200 bg-white px-5 py-4"
+            >
+              <div>
+                <h2
+                  id="certificate-title"
+                  class="text-lg font-semibold text-gray-900"
+                >
+                  Sertifikat
+                </h2>
+
+                <p class="text-sm text-gray-500">Detail sertifikat</p>
+              </div>
+
+              <button
+                type="button"
+                id="certificate-close"
+                class="rounded-lg p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-700"
+              >
+                <svg
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M6 6l12 12M18 6L6 18"
+                  />
+                </svg>
+              </button>
+            </div>
+            <!-- Image -->
+            <div
+              class="flex max-h-[calc(95vh-80px)] items-center justify-center overflow-auto bg-gray-100 p-6"
+            >
+              <img
+                id="certificate-modal-image"
+                src=""
+                alt=""
+                class="max-h-[75vh] max-w-full rounded-lg object-contain shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================================== -->
+      <!-- PRESTASI -->
+      <!-- ========================================================================== -->
+      <!-- <section id="prestasi">
             <p class="text-4xl mb-2 mt-4 text-heading text-center"><strong>Prestasi</strong></p>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div class="grid gap-4">
@@ -701,27 +1016,51 @@
             </div>
         </section> -->
 
-        <!-- ========================================================================== -->
-        <!-- PENGALAMAN -->
-        <!-- ========================================================================== -->
-        <section id="kerja" class="scroll-mt-24">
-            <div class="max-w-screen-xl mx-auto px-4 py-8">
-                <div class=" mt-8">
-                    <h2 class="text-4xl md:text-5xl font-bold text-heading text-center mb-2"> Kerja </h2>  
-                    <p class="text-base font-medium text-secondary lg:text-lg text-center">Melalui pengalaman kerja, saya terus mengembangkan keterampilan di bidang teknologi, menerapkan pengetahuan yang telah dipelajari, serta belajar menghadapi berbagai tantangan dan menemukan solusi yang efektif dalam menyelesaikan pekerjaan.</p>
-                    <p class="text-2xl p-6 text-heading"><strong>Biro Teknologi Informasi</strong></p>
-                    <div id="gallery" class="relative w-full" data-carousel="slide">
-                        <!-- Carousel wrapper -->
-                        <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
-                            <!-- Item 1 -->
-                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                                <img src="dist/img/kerja/1.jpeg" class="absolute block w-full h-full object-cover object-center" alt="">
-                            </div>
-                            <!-- Item 2
-                            <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
-                                <img src="#" class="absolute block w-full h-full object-cover object-center" alt="">
-                            </div>
-                            Item 3
+      <!-- ========================================================================== -->
+      <!-- PENGALAMAN -->
+      <!-- ========================================================================== -->
+      <section id="kerja" class="scroll-mt-24">
+        <div class="max-w-screen-xl mx-auto px-4 py-8">
+          <div class="mt-8">
+            <h2
+              class="text-4xl md:text-5xl font-bold text-heading text-center mb-2"
+            >
+              Kerja
+            </h2>
+            <p
+              class="text-base font-medium text-secondary lg:text-lg text-center"
+            >
+              Melalui pengalaman kerja, saya terus mengembangkan keterampilan di
+              bidang teknologi, menerapkan pengetahuan yang telah dipelajari,
+              serta belajar menghadapi berbagai tantangan dan menemukan solusi
+              yang efektif dalam menyelesaikan pekerjaan.
+            </p>
+            <p class="text-2xl p-6 text-heading">
+              <strong>Biro Teknologi Informasi</strong>
+            </p>
+            <div id="gallery" class="relative w-full" data-carousel="slide">
+              <!-- Carousel wrapper -->
+              <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+                <!-- Item 1 -->
+                <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                  <img
+                    src="dist/img/kerja/1.jpeg"
+                    class="absolute block w-full h-full object-cover object-center"
+                    alt=""
+                  />
+                </div>
+                Item 2
+                <div
+                  class="hidden duration-700 ease-in-out"
+                  data-carousel-item="active"
+                >
+                  <img
+                    src="dist/img/kerja/2.jpeg"
+                    class="absolute block w-full h-full object-cover object-center"
+                    alt=""
+                  />
+                </div>
+                <!--Item 3
                             <div class="hidden duration-700 ease-in-out" data-carousel-item>
                                 <img src="#" class="absolute block w-full h-full object-cover object-center" alt="">
                             </div>
@@ -733,34 +1072,89 @@
                             <div class="hidden duration-700 ease-in-out" data-carousel-item>
                                 <img src="#" class="absolute block w-full h-full object-cover object-center" alt="">
                             </div> -->
-                        </div>
-                        <!-- Slider controls -->
-                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
-                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                                <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
-                                <span class="sr-only">Previous</span>
-                            </span>
-                        </button>
-                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
-                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                                <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
-                                <span class="sr-only">Next</span>
-                            </span>
-                        </button>
-                    </div>
-                </div>
+              </div>
+              <!-- Slider controls -->
+              <button
+                type="button"
+                class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-prev
+              >
+                <span
+                  class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+                >
+                  <svg
+                    class="w-5 h-5 text-white rtl:rotate-180"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m15 19-7-7 7-7"
+                    />
+                  </svg>
+                  <span class="sr-only">Previous</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-next
+              >
+                <span
+                  class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+                >
+                  <svg
+                    class="w-5 h-5 text-white rtl:rotate-180"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m9 5 7 7-7 7"
+                    />
+                  </svg>
+                  <span class="sr-only">Next</span>
+                </span>
+              </button>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- ========================================================================== -->
-        <!-- ORGANISASI -->
-        <!-- ========================================================================== -->
-        <section id="organisasi" class="scroll-mt-24">
-            <div class="max-w-screen-xl mx-auto px-4 py-8">      
-                <h2 class="text-4xl md:text-5xl font-bold text-heading text-center mb-2"> Organisasi </h2> 
-                <p class="text-base font-medium text-secondary lg:text-lg text-center">Selain kemampuan teknis, saya juga membangun soft skill melalui organisasi, seperti kepemimpinan, kolaborasi, dan penyelesaian masalah. Keterampilan ini saya bawa ke dalam setiap pekerjaan yang saya tangani.</p>
-                <!-- <p class="text-2xl p-6 text-heading"><strong>Volleyball</strong></p> -->
-                <!-- <div id="gallery" class="relative w-full" data-carousel="slide">
+      <!-- ========================================================================== -->
+      <!-- ORGANISASI -->
+      <!-- ========================================================================== -->
+      <section id="organisasi" class="scroll-mt-24">
+        <div class="max-w-screen-xl mx-auto px-4 py-8">
+          <h2
+            class="text-4xl md:text-5xl font-bold text-heading text-center mb-2"
+          >
+            Organisasi
+          </h2>
+          <p
+            class="text-base font-medium text-secondary lg:text-lg text-center"
+          >
+            Selain kemampuan teknis, saya juga membangun soft skill melalui
+            organisasi, seperti kepemimpinan, kolaborasi, dan penyelesaian
+            masalah. Keterampilan ini saya bawa ke dalam setiap pekerjaan yang
+            saya tangani.
+          </p>
+          <!-- <p class="text-2xl p-6 text-heading"><strong>Volleyball</strong></p> -->
+          <!-- <div id="gallery" class="relative w-full" data-carousel="slide">
                     Carousel wrapper
                     <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
                         Item 1
@@ -799,442 +1193,680 @@
                         </span>
                     </button>
                 </div> -->
-                <p class="text-2xl p-6 text-heading"><strong>Kelompok Studi Pasar Modal (KSPM)</strong></p>
-                <div id="gallery" class="relative w-full" data-carousel="slide">
-                    <!-- Carousel wrapper -->
-                    <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
-                        <!-- Item 1 -->
-                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="dist/img/organisasi/kspm/1.jpeg" class="absolute block w-full h-full object-cover object-center" alt="">
-                        </div>
-                        <!-- Item 2 -->
-                        <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
-                            <img src="dist/img/organisasi/kspm/2.jpeg" class="absolute block w-full h-full object-cover object-center" alt="">
-                        </div>
-                        <!-- Item 3 -->
-                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="dist/img/organisasi/kspm/3.jpeg" class="absolute block w-full h-full object-cover object-center" alt="">
-                        </div>
-                        <!-- Item 4 -->
-                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="dist/img/organisasi/kspm/4.jpg" class="absolute block w-full h-full object-cover object-center" alt="">
-                        </div>
-                        <!-- Item 5 -->
-                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="dist/img/organisasi/kspm/5.jpeg" class="absolute block w-full h-full object-cover object-center" alt="">
-                        </div>
-                    </div>
-                    <!-- Slider controls -->
-                    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
-                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
-                            <span class="sr-only">Previous</span>
-                        </span>
-                    </button>
-                    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
-                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
-                            <span class="sr-only">Next</span>
-                        </span>
-                    </button>
-                </div>
-                <p class="text-2xl ml-6 mt-6 text-heading"><strong>Sertifikat</strong></p>
-                <p class="text-base font-medium text-secondary lg:text-lg ml-6">Sertifikat dari kegiatan yang saya ikuti selama menjadi bagian organisasi</p>
-                <div class="grid grid-cols-1 md:grid-cols-3 mt-4 gap-6 max-w-6xl mx-auto">
-                   
-                    <!-- ser.wadesain -->
-                    <button type="button" class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif1.png" data-title="Sertifikat Wakil Kepala Divisi Desain" >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif1.png" alt="Sertifikat Wakil Desain" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat Wakil Kepala Divisi Desain
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-
-                    <!-- KSPM 23-24 -->
-                    <button type="button"class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif2.jpg" data-title="Sertifikat KSPM 23-24" >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif2.jpg" alt="Sertifikat KSPM 23-24" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105">
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat KSPM Divisi Info Lomba 2023-2024
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- CMSE -->
-                    <button type="button" class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif3.jpg"
-                        data-title="Sertifikat CMSE 2024" >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif3.jpg" alt="Sertifikat CMSE" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat CMSE 2024
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- SPM12023 -->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif4.jpg"
-                        data-title="Sertifikat SPM 1 2023"
-                    >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif4.jpg" alt="Sertifikat SPM 1 2023" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat SPM 1 2023
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- Having fund-->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif5.jpg"
-                        data-title="Sertifikat Having Fund 2023"
-                    >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif5.jpg" alt="Sertifikat Having Fund 2023" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105">
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat Having Fund 2023
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- MINFEST SEMINAR 2025 -->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif6.jpg"
-                        data-title="Sertifikat MINFEST 2025" >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif6.jpg" alt="Sertifikat MINFEST 2025" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105">
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat MINFEST SEMINAR 2025
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- MINFEST TALKSHOW 2025 -->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif7.jpg"
-                        data-title="Sertifikat MINFEST TALKSHOW 2025" >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif7.jpg" alt="Sertifikat MINFEST TALKSHOW 2025" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat MINFEST TALKSHOW 2025
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- MINFEST TALKSHOW 2024 -->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif8.jpg"
-                        data-title="Sertifikat MINFEST TALKSHOW 2024"
-                    >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif8.jpg" alt="Sertifikat MINFEST TALKSHOW 2024" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat MINFEST TALKSHOW 2024
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-
-                    <!-- SPM 2 2025 -->
-                    <button type="button" class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
-                        data-image="dist/img/organisasi/kspm/sertif9.png"
-                        data-title="Sertifikat SPM 2 2025"
-                    >
-                        <div class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100">
-                            <img src="dist/img/organisasi/kspm/sertif9.png" alt="Sertifikat SPM 2 2025" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" >
-                        </div>
-                        <div class="mt-4">
-                            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
-                                Sertifikat SPM 2 2025
-                            </h3>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Klik untuk melihat sertifikat
-                            </p>
-                        </div>
-                    </button>
-                </div>
-                <div class="mt-8 flex justify-center">
-                    <button id="toggle-certificates" type="button" class="rounded-lg border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-700 transition hover:bg-gray-100 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-800">
-                        Sertifikat Lainnya
-                        <span id="certificate-icon" class="ml-1">↓</span>
-                    </button>
-                </div>
+          <p class="text-2xl p-6 text-heading">
+            <strong>Kelompok Studi Pasar Modal (KSPM)</strong>
+          </p>
+          <div id="gallery" class="relative w-full" data-carousel="slide">
+            <!-- Carousel wrapper -->
+            <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+              <!-- Item 1 -->
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img
+                  src="dist/img/organisasi/kspm/1.jpeg"
+                  class="absolute block w-full h-full object-cover object-center"
+                  alt=""
+                />
+              </div>
+              <!-- Item 2 -->
+              <div
+                class="hidden duration-700 ease-in-out"
+                data-carousel-item="active"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/2.jpeg"
+                  class="absolute block w-full h-full object-cover object-center"
+                  alt=""
+                />
+              </div>
+              <!-- Item 3 -->
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img
+                  src="dist/img/organisasi/kspm/3.jpeg"
+                  class="absolute block w-full h-full object-cover object-center"
+                  alt=""
+                />
+              </div>
+              <!-- Item 4 -->
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img
+                  src="dist/img/organisasi/kspm/4.jpg"
+                  class="absolute block w-full h-full object-cover object-center"
+                  alt=""
+                />
+              </div>
+              <!-- Item 5 -->
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img
+                  src="dist/img/organisasi/kspm/5.jpeg"
+                  class="absolute block w-full h-full object-cover object-center"
+                  alt=""
+                />
+              </div>
             </div>
-        </section>
+            <!-- Slider controls -->
+            <button
+              type="button"
+              class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+              data-carousel-prev
+            >
+              <span
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+              >
+                <svg
+                  class="w-5 h-5 text-white rtl:rotate-180"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m15 19-7-7 7-7"
+                  />
+                </svg>
+                <span class="sr-only">Previous</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+              data-carousel-next
+            >
+              <span
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+              >
+                <svg
+                  class="w-5 h-5 text-white rtl:rotate-180"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m9 5 7 7-7 7"
+                  />
+                </svg>
+                <span class="sr-only">Next</span>
+              </span>
+            </button>
+          </div>
+          <p class="text-2xl ml-6 mt-6 text-heading">
+            <strong>Sertifikat</strong>
+          </p>
+          <p class="text-base font-medium text-secondary lg:text-lg ml-6">
+            Sertifikat dari kegiatan yang saya ikuti selama menjadi bagian
+            organisasi
+          </p>
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 mt-4 gap-6 max-w-6xl mx-auto"
+          >
+            <!-- ser.wadesain -->
+            <button
+              type="button"
+              class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif1.png"
+              data-title="Sertifikat Wakil Kepala Divisi Desain"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif1.png"
+                  alt="Sertifikat Wakil Desain"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat Wakil Kepala Divisi Desain
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-        <!-- ========================================================================== -->
-        <!-- SHOW CV -->
-        <!-- ========================================================================== -->
+            <!-- KSPM 23-24 -->
+            <button
+              type="button"
+              class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif2.jpg"
+              data-title="Sertifikat KSPM 23-24"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif2.jpg"
+                  alt="Sertifikat KSPM 23-24"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat KSPM Divisi Info Lomba 2023-2024
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-        <!-- Floating Button -->
-        <button type="button" data-modal-target="cv-modal" data-modal-toggle="cv-modal"
-            class="fixed bottom-8 right-8 z-40 inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-medium text-white shadow-lg transition hover:bg-blue-700"
-        >
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
-                    d="M12 16V4m0 12 4-4m-4 4-4-4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/>
-            </svg>
-            Lihat CV
-        </button>
+            <!-- CMSE -->
+            <button
+              type="button"
+              class="certificate-card group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif3.jpg"
+              data-title="Sertifikat CMSE 2024"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif3.jpg"
+                  alt="Sertifikat CMSE"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat CMSE 2024
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-        <!-- Modal -->
-        <div id="cv-modal"
-            tabindex="-1"
-            aria-hidden="true"
-            class="hidden fixed inset-0 z-50 items-center justify-center bg-gray-950/60 p-4">
+            <!-- SPM12023 -->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif4.jpg"
+              data-title="Sertifikat SPM 1 2023"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif4.jpg"
+                  alt="Sertifikat SPM 1 2023"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat SPM 1 2023
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-            <div class="relative w-full max-w-md">
+            <!-- Having fund-->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif5.jpg"
+              data-title="Sertifikat Having Fund 2023"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif5.jpg"
+                  alt="Sertifikat Having Fund 2023"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat Having Fund 2023
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-                <div class="overflow-hidden rounded-3xl bg-white shadow-2xl">
+            <!-- MINFEST SEMINAR 2025 -->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif6.jpg"
+              data-title="Sertifikat MINFEST 2025"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif6.jpg"
+                  alt="Sertifikat MINFEST 2025"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat MINFEST SEMINAR 2025
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-                    <!-- Header -->
-                    <div class="flex items-center justify-between px-6 pt-6">
+            <!-- MINFEST TALKSHOW 2025 -->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif7.jpg"
+              data-title="Sertifikat MINFEST TALKSHOW 2025"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif7.jpg"
+                  alt="Sertifikat MINFEST TALKSHOW 2025"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat MINFEST TALKSHOW 2025
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-                        <div>
-                            <p class="mt-1 text-sm text-gray-500">
-                                Masukkan PDF ke dalam ring untuk download CV
-                            </p>
-                        </div>
+            <!-- MINFEST TALKSHOW 2024 -->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif8.jpg"
+              data-title="Sertifikat MINFEST TALKSHOW 2024"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif8.jpg"
+                  alt="Sertifikat MINFEST TALKSHOW 2024"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat MINFEST TALKSHOW 2024
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
 
-                        <button
-                            type="button"
-                            data-modal-hide="cv-modal"
-                            aria-label="Tutup"
-                            class="rounded-xl p-2 text-gray-400 transition hover:bg-gray-100 hover:text-gray-700">
-
-                            <svg class="h-5 w-5"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                stroke="currentColor">
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="2"
-                                    d="m6 6 12 12M18 6 6 18"/>
-                            </svg>
-
-                        </button>
-
-                    </div>
-
-
-                    <!-- Basketball Area -->
-                    <div id="basketball-area"
-                        class="relative mx-6 mt-5 h-80 overflow-hidden rounded-2xl bg-slate-900">
-
-                        <!-- Background -->
-                        <div class="absolute inset-0 bg-gradient-to-black from-slate-800 to-slate-950"></div>
-
-                        <!-- Court -->
-                        <div class="absolute bottom-0 left-0 right-0 h-24 border-t border-white/10 bg-slate-800/80">
-                        </div>
-
-
-                        <!-- Basketball Hoop -->
-                        <div id="basket-hoop"
-                            class="absolute left-1/2 top-8 z-20 -translate-x-1/2">
-
-                            <img
-                                src="dist/img/cv/ring.png"
-                                alt="Basketball hoop"
-                                class="h-36 w-auto object-contain drop-shadow-lg"
-                            >
-                        </div>
-
-
-                        <!-- PDF Ball -->
-                        <div id="pdf-ball"
-                            draggable="true"
-                            class="absolute bottom-8 left-1/2 z-30 flex h-16 w-16 -translate-x-1/2 cursor-grab select-none items-center justify-center rounded-full bg-red-500 text-white shadow-xl transition-transform duration-150 hover:scale-110 active:cursor-grabbing">
-
-                            <svg class="h-8 w-8"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                stroke="currentColor">
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="1.7"
-                                    d="M7 3.75h6l5 5v11.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z"/>
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="1.7"
-                                    d="M13 3.75v5h5M8 14h6m-6 3h6"/>
-                            </svg>
-
-                        </div>
-
-
-                        <!-- Instruction -->
-                        <div id="basket-instruction"
-                            class="absolute bottom-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-xs text-white/60">
-                            Drag PDF ke arah ring
-                        </div>
-
-
-                        <!-- Success -->
-                        <div id="basket-success"
-                            class="pointer-events-none absolute inset-0 z-40 hidden items-center justify-center bg-black/40">
-
-                            <div class="text-center">
-
-                                <div class="text-5xl">
-                                    🏀
-                                </div>
-
-                                <p class="mt-2 text-xl font-bold text-white">
-                                    SCORE! 🎉
-                                </p>
-
-                                <p class="mt-1 text-sm text-white/80">
-                                    CV sedang di-download...
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- File Information -->
-                    <div class="mx-6 my-5 flex items-center gap-3 rounded-xl border border-gray-200 p-4">
-
-                        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-red-50 text-red-600">
-
-                            <svg class="h-6 w-6"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                stroke="currentColor">
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="1.7"
-                                    d="M7 3.75h6l5 5v11.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z"/>
-
-                                <path
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="1.7"
-                                    d="M13 3.75v5h5M8 14h6m-6 3h6"/>
-                            </svg>
-
-                        </div>
-
-                        <div class="min-w-0 flex-1">
-
-                            <p class="truncate text-sm font-medium text-gray-900">
-                                Curriculum Vitae
-                            </p>
-
-                            <p class="mt-1 text-xs text-gray-500">
-                                PDF · CV Bahasa Indonesia
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
+            <!-- SPM 2 2025 -->
+            <button
+              type="button"
+              class="certificate-card extra-certificate hidden group rounded-2xl border border-gray-200 bg-gray-50 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg dark:bg-gray-800 dark:hover:bg-slate-500 dark:border-gray-700"
+              data-image="dist/img/organisasi/kspm/sertif9.png"
+              data-title="Sertifikat SPM 2 2025"
+            >
+              <div
+                class="flex h-64 items-center justify-center overflow-hidden rounded-xl bg-gray-100"
+              >
+                <img
+                  src="dist/img/organisasi/kspm/sertif9.png"
+                  alt="Sertifikat SPM 2 2025"
+                  class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="font-semibold text-gray-900 dark:text-gray-100">
+                  Sertifikat SPM 2 2025
+                </h3>
+                <p class="mt-1 text-sm text-gray-500">
+                  Klik untuk melihat sertifikat
+                </p>
+              </div>
+            </button>
+          </div>
+          <div class="mt-8 flex justify-center">
+            <button
+              id="toggle-certificates"
+              type="button"
+              class="rounded-lg border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-700 transition hover:bg-gray-100 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-800"
+            >
+              Sertifikat Lainnya
+              <span id="certificate-icon" class="ml-1">↓</span>
+            </button>
+          </div>
         </div>
+      </section>
 
+      <!-- ========================================================================== -->
+      <!-- SHOW CV -->
+      <!-- ========================================================================== -->
 
+      <!-- Floating Button -->
+      <button
+        type="button"
+        data-modal-target="cv-modal"
+        data-modal-toggle="cv-modal"
+        class="fixed bottom-8 right-8 z-40 inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-medium text-white shadow-lg transition hover:bg-blue-700"
+      >
+        <svg
+          class="h-5 w-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M12 16V4m0 12 4-4m-4 4-4-4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"
+          />
+        </svg>
+        Lihat CV
+      </button>
+
+      <!-- Modal -->
+      <div
+        id="cv-modal"
+        tabindex="-1"
+        aria-hidden="true"
+        class="hidden fixed inset-0 z-50 items-center justify-center bg-gray-950/60 p-4"
+      >
+        <div class="relative w-full max-w-md">
+          <div class="overflow-hidden rounded-3xl bg-white shadow-2xl">
+            <!-- Header -->
+            <div class="flex items-center justify-between px-6 pt-6">
+              <div>
+                <p class="mt-1 text-sm text-gray-500">
+                  Masukkan PDF ke dalam ring untuk download CV
+                </p>
+              </div>
+
+              <button
+                type="button"
+                data-modal-hide="cv-modal"
+                aria-label="Tutup"
+                class="rounded-xl p-2 text-gray-400 transition hover:bg-gray-100 hover:text-gray-700"
+              >
+                <svg
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m6 6 12 12M18 6 6 18"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Basketball Area -->
+            <div
+              id="basketball-area"
+              class="relative mx-6 mt-5 h-80 overflow-hidden rounded-2xl bg-slate-900"
+            >
+              <!-- Background -->
+              <div
+                class="absolute inset-0 bg-gradient-to-black from-slate-800 to-slate-950"
+              ></div>
+
+              <!-- Court -->
+              <div
+                class="absolute bottom-0 left-0 right-0 h-24 border-t border-white/10 bg-slate-800/80"
+              ></div>
+
+              <!-- Basketball Hoop -->
+              <div
+                id="basket-hoop"
+                class="absolute left-1/2 top-8 z-20 -translate-x-1/2"
+              >
+                <img
+                  src="dist/img/cv/ring.png"
+                  alt="Basketball hoop"
+                  class="h-36 w-auto object-contain drop-shadow-lg"
+                />
+              </div>
+
+              <!-- PDF Ball -->
+              <div
+                id="pdf-ball"
+                draggable="true"
+                class="absolute bottom-8 left-1/2 z-30 flex h-16 w-16 -translate-x-1/2 cursor-grab select-none items-center justify-center rounded-full bg-red-500 text-white shadow-xl transition-transform duration-150 hover:scale-110 active:cursor-grabbing"
+              >
+                <svg
+                  class="h-8 w-8"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    d="M7 3.75h6l5 5v11.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z"
+                  />
+
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    d="M13 3.75v5h5M8 14h6m-6 3h6"
+                  />
+                </svg>
+              </div>
+
+              <!-- Instruction -->
+              <div
+                id="basket-instruction"
+                class="absolute bottom-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap text-xs text-white/60"
+              >
+                Drag PDF ke arah ring
+              </div>
+
+              <!-- Success -->
+              <div
+                id="basket-success"
+                class="pointer-events-none absolute inset-0 z-40 hidden items-center justify-center bg-black/40"
+              >
+                <div class="text-center">
+                  <div class="text-5xl">🏀</div>
+
+                  <p class="mt-2 text-xl font-bold text-white">SCORE! 🎉</p>
+
+                  <p class="mt-1 text-sm text-white/80">
+                    CV sedang di-download...
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- File Information -->
+            <div
+              class="mx-6 my-5 flex items-center gap-3 rounded-xl border border-gray-200 p-4"
+            >
+              <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-red-50 text-red-600"
+              >
+                <svg
+                  class="h-6 w-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    d="M7 3.75h6l5 5v11.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z"
+                  />
+
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    d="M13 3.75v5h5M8 14h6m-6 3h6"
+                  />
+                </svg>
+              </div>
+
+              <div class="min-w-0 flex-1">
+                <p class="truncate text-sm font-medium text-gray-900">
+                  Curriculum Vitae
+                </p>
+
+                <p class="mt-1 text-xs text-gray-500">
+                  PDF · CV Bahasa Indonesia
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
 
     <!-- ========================================================================== -->
     <!-- FOOTER -->
     <!-- ========================================================================== -->
-    
+
     <footer class="bg-gray-200 dark:bg-gray-800">
-        <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
-            <div class="w-full border-t border-slate-400 pt-8 "></div>
-            <div class="md:flex md:justify-center">
-                <div class="mb-6 md:mb-0 w-full">
-                    <div class="flex mt-4 justify-center sm:justify-center sm:mt-0">
-                        <a href="https://wa.me/6281380730545?text=halo%20saya%20ingin%20kerjasama" class="text-body hover:text-slate-500" aria-label="WhatsApp">
-                            <svg class="w-7 h-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.1 0C5.54 0 .2 5.34.2 11.9c0 2.1.55 4.15 1.6 5.96L.1 24l6.29-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9a11.82 11.82 0 0 0-3.48-8.42ZM12.1 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 1 1 8.38 4.62Zm5.42-7.39c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.07-.81.38-.28.3-1.06 1.03-1.06 2.51s1.09 2.91 1.24 3.11c.15.2 2.14 3.27 5.18 4.59.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/>
-                            </svg>
-                            <span class="sr-only">WhatsApp</span>
-                        </a>
-                        <a href="mailto:dwinurcahyo.1e@gmail.com" class="text-body hover:text-slate-500 ms-5" aria-label="Email">
-                            <svg class="w-7 h-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M3 6.75A2.75 2.75 0 0 1 5.75 4h12.5A2.75 2.75 0 0 1 21 6.75v10.5A2.75 2.75 0 0 1 18.25 20H5.75A2.75 2.75 0 0 1 3 17.25V6.75Zm2.12-.75 6.88 5.12a1 1 0 0 0 1.2 0L18.88 6H5.12Zm14.13 2.08-5.74 4.27a3.75 3.75 0 0 1-4.47 0L4.75 7.33v9.92c0 .41.34.75.75.75h12.5c.41 0 .75-.34.75-.75V7.33Z"/></svg>
-                            <span class="sr-only">Email</span>
-                        </a>
-                        <a href="https://www.instagram.com/_dwinurcahyo" class="text-body hover:text-slate-500 ms-5" aria-label="Instagram">
-                            <svg class="w-7 h-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.75 1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 6.5A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 1.5A4 4 0 1 0 16 12a4 4 0 0 0-4-4Z"/></svg>
-                            <span class="sr-only">Instagram page</span>
-                        </a>
-                        <a href="https://github.com/Dwinurcahyo2" class="text-body hover:text-slate-500 ms-5">
-                            <svg class="w-7 h-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
-                            <span class="sr-only">GitHub account</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/dwi-nurcahyo-081532245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-body hover:text-slate-500 ms-5" aria-label="LinkedIn">
-                            <svg class="w-7 h-7" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 17.5V9.93H5.82v7.57h2.52ZM7.08 8.9a1.46 1.46 0 1 0 0-2.92 1.46 1.46 0 0 0 0 2.92Zm10.42 8.6v-4.14c0-2.22-1.19-3.25-2.78-3.25a2.4 2.4 0 0 0-2.16 1.19V9.93h-2.52c.03.72 0 7.57 0 7.57h2.52v-4.23c0-.23.02-.45.08-.61.18-.45.58-.92 1.26-.92.89 0 1.25.69 1.25 1.7v4.06h2.35Z"/></svg>
-                            <span class="sr-only">LinkedIn profile</span>
-                        </a>
-                    </div>
-                </div>
+      <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="w-full border-t border-slate-400 pt-8"></div>
+        <div class="md:flex md:justify-center">
+          <div class="mb-6 md:mb-0 w-full">
+            <div class="flex mt-4 justify-center sm:justify-center sm:mt-0">
+              <a
+                href="https://wa.me/6281380730545?text=halo%20saya%20ingin%20kerjasama"
+                class="text-body hover:text-slate-500"
+                aria-label="WhatsApp"
+              >
+                <svg
+                  class="w-7 h-7"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M20.52 3.48A11.82 11.82 0 0 0 12.1 0C5.54 0 .2 5.34.2 11.9c0 2.1.55 4.15 1.6 5.96L.1 24l6.29-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9a11.82 11.82 0 0 0-3.48-8.42ZM12.1 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 1 1 8.38 4.62Zm5.42-7.39c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.07-.81.38-.28.3-1.06 1.03-1.06 2.51s1.09 2.91 1.24 3.11c.15.2 2.14 3.27 5.18 4.59.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"
+                  />
+                </svg>
+                <span class="sr-only">WhatsApp</span>
+              </a>
+              <a
+                href="mailto:dwinurcahyo.1e@gmail.com"
+                class="text-body hover:text-slate-500 ms-5"
+                aria-label="Email"
+              >
+                <svg
+                  class="w-7 h-7"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M3 6.75A2.75 2.75 0 0 1 5.75 4h12.5A2.75 2.75 0 0 1 21 6.75v10.5A2.75 2.75 0 0 1 18.25 20H5.75A2.75 2.75 0 0 1 3 17.25V6.75Zm2.12-.75 6.88 5.12a1 1 0 0 0 1.2 0L18.88 6H5.12Zm14.13 2.08-5.74 4.27a3.75 3.75 0 0 1-4.47 0L4.75 7.33v9.92c0 .41.34.75.75.75h12.5c.41 0 .75-.34.75-.75V7.33Z"
+                  />
+                </svg>
+                <span class="sr-only">Email</span>
+              </a>
+              <a
+                href="https://www.instagram.com/_dwinurcahyo"
+                class="text-body hover:text-slate-500 ms-5"
+                aria-label="Instagram"
+              >
+                <svg
+                  class="w-7 h-7"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.75 1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 6.5A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 1.5A4 4 0 1 0 16 12a4 4 0 0 0-4-4Z"
+                  />
+                </svg>
+                <span class="sr-only">Instagram page</span>
+              </a>
+              <a
+                href="https://github.com/Dwinurcahyo2"
+                class="text-body hover:text-slate-500 ms-5"
+              >
+                <svg
+                  class="w-7 h-7"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                <span class="sr-only">GitHub account</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/dwi-nurcahyo-081532245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                class="text-body hover:text-slate-500 ms-5"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  class="w-7 h-7"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 17.5V9.93H5.82v7.57h2.52ZM7.08 8.9a1.46 1.46 0 1 0 0-2.92 1.46 1.46 0 0 0 0 2.92Zm10.42 8.6v-4.14c0-2.22-1.19-3.25-2.78-3.25a2.4 2.4 0 0 0-2.16 1.19V9.93h-2.52c.03.72 0 7.57 0 7.57h2.52v-4.23c0-.23.02-.45.08-.61.18-.45.58-.92 1.26-.92.89 0 1.25.69 1.25 1.7v4.06h2.35Z"
+                  />
+                </svg>
+                <span class="sr-only">LinkedIn profile</span>
+              </a>
             </div>
-            
-        </div>  
+          </div>
+        </div>
+      </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="dist/js/script.js" defer></script>
-
-</body>
+  </body>
 </html>
